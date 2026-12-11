@@ -1,0 +1,8 @@
+# FoodBridge save files and build output
+*.txt
+*.class
+out/
+
+# IntelliJ settings
+.idea/
+*.iml
